@@ -44,3 +44,21 @@ until a repository test or benchmark verifies the proposed use.
 - **开源Agent框架刷爆ARC-AGI-3，「自我改进」的RLM harness引争议**
   Source: https://k.sina.com.cn/article_5952915705_162d248f906703knx0.html?from=pcsearch
   Signal: Daily Sina collector selected this with score=14, theme=tool_implementation, lane=local_skill_or_tool. Verify exact article before use. Signals: +5:agent, +5:智能体, +4:harness. Intro: （来源：机器之心）机器之心编辑部一款新开源的智能体框架（harness），声称在 ARC-AGI-3 上联合 Opus 5 拿到了 95.5% 的成绩，超过人类专家基线...
+
+## Intake: 2026-08-21-103001
+
+Public-news signals for product research. These records do not change product behavior
+until a repository test or benchmark verifies the proposed use.
+
+- **AI忙落地，Harness能否成为“终极武器”？**
+  Source: https://k.sina.com.cn/article_5953189932_162d6782c06704vsyy.html?from=pcsearch
+  Signal: Daily Sina collector selected this with score=16, theme=tool_implementation, lane=local_skill_or_tool. Verify exact article before use. Signals: +5:智能体, +4:编程, +4:harness, +3:开发者. Intro: （来源：钛媒体APP）图片来源：unsplash8月，Harness成了AI圈的“热词”。先是7月末阿里旗下的编程智能体Qoder开源辅助工具Better Harness，随即在开发者社区引发关注...
+
+## Intake: 2026-08-22-223001
+
+Public-news signals for product research. These records do not change product behavior
+until a repository test or benchmark verifies the proposed use.
+
+- **Google：和agent一样，环境也可以有Harness**
+  Source: https://k.sina.com.cn/article_5953190046_162d6789e06703q0fa.html?from=pcsearch
+  Signal: Daily Sina collector selected this with score=9, theme=tool_implementation, lane=local_skill_or_tool. Verify exact article before use. Signals: +5:agent, +4:harness. Intro: （来源：机器之心）我们花了许多时间给 LLM 配上了 harness，来帮助 LLM 成为 agent 更好的完成在复杂环境中的任务，那么在环境这一端呢...
