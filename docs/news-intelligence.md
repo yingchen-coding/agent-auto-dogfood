@@ -62,3 +62,12 @@ until a repository test or benchmark verifies the proposed use.
 - **Google：和agent一样，环境也可以有Harness**
   Source: https://k.sina.com.cn/article_5953190046_162d6789e06703q0fa.html?from=pcsearch
   Signal: Daily Sina collector selected this with score=9, theme=tool_implementation, lane=local_skill_or_tool. Verify exact article before use. Signals: +5:agent, +4:harness. Intro: （来源：机器之心）我们花了许多时间给 LLM 配上了 harness，来帮助 LLM 成为 agent 更好的完成在复杂环境中的任务，那么在环境这一端呢...
+
+## Intake: 2026-08-24-103000
+
+Public-news signals for product research. These records do not change product behavior
+until a repository test or benchmark verifies the proposed use.
+
+- **讯飞招采助手通过信通院AI招采能力评估，系国内首家**
+  Source: https://k.sina.com.cn/article_5952915705_162d248f906703m8ly.html?from=pcsearch
+  Signal: Daily Sina collector selected this with score=5, theme=tool_implementation, lane=local_skill_or_tool. Verify exact article before use. Signals: +5:智能体. Intro: （来源：科大讯飞集团）近日，讯飞招采助手通过中国信通院可信AI招采智能体能力评估，达到4+级评级，成为国内首家通过该项评估并获得当前最高评级的产品...
