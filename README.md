@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/yingchen-coding/agent-auto-dogfood/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchen-coding/agent-auto-dogfood/actions)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 
 ![agent-auto-dogfood — turn agent chat logs into a fix list](assets/demo.svg)
 

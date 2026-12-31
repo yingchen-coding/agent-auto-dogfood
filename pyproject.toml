@@ -7,7 +7,7 @@ name = "agent-auto-dogfood"
 version = "0.1.0"
 description = "Turn AI-agent traces into product todos for automatic dogfooding."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 requires-python = ">=3.10"
 authors = [{ name = "Ying Chen" }]
 keywords = ["ai-agents", "dogfooding", "agent-traces", "product-management", "todos"]
